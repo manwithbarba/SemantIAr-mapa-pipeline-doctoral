@@ -1,8 +1,9 @@
 # SemantIAr · mapa del pipeline doctoral v3
 
 Esta publicación es el mapa interactivo y autocontenido del pipeline doctoral
-de SemantIAr. Fue regenerada el **25 de julio de 2026** para que la secuencia
-visible coincida con la implementación consolidada y no con módulos históricos.
+de SemantIAr. Fue actualizada el **5 de septiembre de 2026** para que la
+secuencia visible y los enlaces operativos coincidan con la implementación
+consolidada y no con módulos históricos.
 
 ## Qué es SemantIAr
 
@@ -88,11 +89,19 @@ modelos, índices FAISS, bases SNOMED CT ni secretos. Es una vista documental
 del sistema; para ejecutar el pipeline se requieren los artefactos autorizados
 del repositorio doctoral privado.
 
+## Perfil portable para notebook CPU
+
+No se mantiene un tercer repositorio de código para CPU: la versión portable es
+el mismo pipeline doctoral con PyTorch/FAISS en CPU. La guía reproducible para
+una notebook de 32 GB está en
+[`docs/OPERACION_CPU_32GB.md`](https://github.com/manwithbarba/proyecto_doctoral_semantiar_15_05_26/blob/codex/pipeline-optimization-20260723/docs/OPERACION_CPU_32GB.md).
+La página del anotador se publica por separado en
+[`semantiar_anotador`](https://github.com/manwithbarba/semantiar_anotador).
+
 ## Fuente y estado
 
-La regeneración se basa en el snapshot local de la rama
-`codex/pipeline-optimization-20260723`, commit base
-`60cc3e88e1cc38ff81cc1f68c724a49761032c54`, junto con consolidaciones de
-trabajo del 25/07/2026. El código y las pruebas del repositorio doctoral son la
+La regeneración se basa en la rama
+`codex/pipeline-optimization-20260723`, commit
+`1151c8f` (5/09/2026). El código y las pruebas del repositorio doctoral son la
 autoridad de comportamiento; este repositorio es una superficie de explicación.
 
